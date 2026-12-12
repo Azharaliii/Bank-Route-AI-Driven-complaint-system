@@ -212,8 +212,6 @@ The dataset is not included in the repository. Download it separately from Kaggl
 
 
 
-**Instructor:** Dr. Ismail Mangrio  
-**Institution:** Sukkur IBA University
 
 ---
 
