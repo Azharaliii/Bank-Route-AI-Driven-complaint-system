@@ -3,10 +3,6 @@
 
 Bank-Route is a machine learning project that analyzes customer complaints written in plain English, predicts their financial product category, estimates their priority, and suggests the appropriate banking department.
 
-**Institution:** Sukkur IBA University  
-**Course:** Machine Learning  
-**Instructor:** Dr. Ismail Mangrio
-
 ---
 
 ## 1. Problem Statement
@@ -214,13 +210,7 @@ The dataset is not included in the repository. Download it separately from Kaggl
 
 ---
 
-## 10. Team
 
-| Name | Role |
-|---|---|
-| Azhar Ali | Team Lead |
-| Khadija Shahid | Data Analyst |
-| Faryal Gul | System Design |
 
 **Instructor:** Dr. Ismail Mangrio  
 **Institution:** Sukkur IBA University
